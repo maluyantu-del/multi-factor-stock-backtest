@@ -1,0 +1,11 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.DS_Store
+
+# 注意：本项目是「作品集」，特意【保留并提交】data/ 与 output/，
+#       这样别人不用跑代码也能直接看到数据和结果图（有图有真相）。
+#       所以这里【不】忽略 data/ 和 output/。

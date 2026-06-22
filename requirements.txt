@@ -1,0 +1,13 @@
+# 多因子选股回测项目依赖
+# Python 3.10+ 建议；开发环境用的是 Python 3.14
+#
+# akshare：免费、免 token 的中国金融数据库，这里只用它取沪深300成分股名单
+# baostock：免费、免注册的 A 股历史数据库，这里用它取日线复权价 + 市净率(PB)/市盈率(PE)
+# 其余是常规科学计算/画图库
+
+akshare>=1.18
+baostock>=0.8
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
